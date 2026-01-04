@@ -19,30 +19,31 @@ Built using **Next.js (App Router)**, **MongoDB**, **NextAuth.js**, and **Tailwi
 ## 🧠 Key Features
 
 ✅ **User Authentication**
-- Google OAuth login using NextAuth  
-- Session management with `SessionProvider`  
+
+- Google OAuth login using NextAuth
+- Session management with `SessionProvider`
 
 ✅ **Job Management**
-- Create, view, and delete job postings  
-- Each job linked to the logged-in user  
+
+- Create, view, and delete job postings
+- Each job linked to the logged-in user
 
 ✅ **Dynamic Routing**
-- `/jobs/[id]` — Detailed job page  
-- `/dashboard` — View your posted jobs  
+
+- `/jobs/[id]` — Detailed job page
+- `/dashboard` — View your posted jobs
 
 ✅ **Server Components**
-- Data fetching directly on the server  
-- Secure interaction with MongoDB  
+
+- Data fetching directly on the server
+- Secure interaction with MongoDB
 
 ✅ **Client Components**
-- Interactive search bar and form handling  
-- Live job filtering and responsive layout  
+
+- Interactive search bar and form handling
+- Live job filtering and responsive layout
 
 ✅ **Modern UI**
-- Clean Tailwind design  
-- Responsive across all devices  
 
----
-
-## 📁 Project Structure
-
+- Clean Tailwind design
+- Responsive across all devices
